@@ -1,0 +1,5 @@
+Error Type,Month-to-month,One year,Two year
+False Negative,18.52,48.15,33.33
+False Positive,82.39,16.52,1.09
+True Negative,11.3,32.7,56.0
+True Positive,93.37,6.63,0.0

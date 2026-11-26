@@ -1,0 +1,5 @@
+Error Type,DSL,Fiber optic,No
+False Negative,48.15,37.04,14.81
+False Positive,31.96,56.74,11.3
+True Negative,41.74,17.39,40.87
+True Positive,24.21,69.74,6.05

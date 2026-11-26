@@ -1,0 +1,5 @@
+Error Type,Bank transfer (automatic),Credit card (automatic),Electronic check,Mailed check
+False Negative,25.93,33.33,22.22,18.52
+False Positive,14.35,16.52,44.57,24.57
+True Negative,30.78,31.65,10.96,26.61
+True Positive,14.41,12.1,57.64,15.85

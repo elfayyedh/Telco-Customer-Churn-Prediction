@@ -1,0 +1,5 @@
+Error Type,No,No internet service,Yes
+False Negative,18.52,14.81,66.67
+False Positive,66.3,11.3,22.39
+True Negative,18.78,40.87,40.35
+True Positive,81.84,6.05,12.1

@@ -1,0 +1,5 @@
+Error Type,tenure,MonthlyCharges,TotalCharges
+False Negative,45.07,73.14,3722.52
+False Positive,22.82,70.27,1928.16
+True Negative,49.24,53.5,2940.68
+True Positive,14.24,72.74,1220.06
